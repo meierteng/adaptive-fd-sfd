@@ -1,0 +1,8 @@
+data/
+__pycache__/
+*.pyc
+*.egg-info/
+results/
+notebook/
+report/
+.DS_Store
